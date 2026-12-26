@@ -15,7 +15,7 @@ public class Queue extends Node implements MyLists<Queue> {
     }
 
     /**
-     * Metodo que verifica se a fila esta vazia
+     * Método que verifica se a fila está vazia
      *
      * @return boolean
      */
@@ -25,9 +25,9 @@ public class Queue extends Node implements MyLists<Queue> {
     }
 
     /**
-     * Metodo que cria um novo no com o valor passado como chave
+     * Método que cria um novo nó com o valor passado como chave
      *
-     * @param key Valor da chave para a procura do no
+     * @param key Valor da chave para a procura do nó
      * @return Node
      */
     private @NotNull Node createNode(double key) {
@@ -37,7 +37,7 @@ public class Queue extends Node implements MyLists<Queue> {
     }
 
     /**
-     * Metodo que adiciona um no ao inicio da fila
+     * Método que adiciona um nó ao início da fila
      *
      * @param key Valor passado como chave
      * @return boolean
@@ -56,7 +56,7 @@ public class Queue extends Node implements MyLists<Queue> {
     }
 
     /**
-     * Metodo que remove um no da fila
+     * Método que remove um nó da fila
      *
      * @param key Valor passado como chave
      * @return boolean
@@ -91,7 +91,7 @@ public class Queue extends Node implements MyLists<Queue> {
     }
 
     /**
-     * Metodo que modifica um no existente da fila, dada a chave passdada como parametro e
+     * Método que modifica um nó existente da fila, dada a chave passada como parâmetro e
      * muda seu valor para uma nova chave
      *
      * @param oldKey Valor da chave antiga
@@ -105,7 +105,7 @@ public class Queue extends Node implements MyLists<Queue> {
     }
 
     /**
-     * Metodo que procura por um no na fila, dada a chave passada como parametro
+     * Método que procura por um nó na fila, dada a chave passada como parâmetro
      *
      * @param key Chave para a busca
      * @return Node
@@ -123,7 +123,7 @@ public class Queue extends Node implements MyLists<Queue> {
     }
 
     /**
-     * Metodo que exibe os nos da fila
+     * Método que exibe os nós da fila
      */
     @Override
     public void printNodes() {
@@ -135,9 +135,9 @@ public class Queue extends Node implements MyLists<Queue> {
     }
 
     /**
-     * Metodo que exibe as informacoes de um no da fila
+     * Método que exibe as informações de um nó da fila
      *
-     * @param key Chave do no que sera exibido
+     * @param key Chave do nó que será exibido
      */
     @Override
     public void printNode(double key) {
@@ -150,9 +150,9 @@ public class Queue extends Node implements MyLists<Queue> {
     }
 
     /**
-     * Metodo que verifica se um no com uma chave presente na fila existe
+     * Método que verifica se um nó com uma chave presente na fila existe
      *
-     * @param key Chave do no que sera procurado
+     * @param key Chave do nó que será procurado
      * @return boolean
      */
     @Override
@@ -162,12 +162,12 @@ public class Queue extends Node implements MyLists<Queue> {
     }
 
     /**
-     * Metodo que anexa novos nos para a sublista dentro de um intervalo especifico
+     * Método que anexa novos nós para a sublista dentro de um intervalo específico
      *
-     * @param node      No iterador de cada funcao
-     * @param response  No raiz que sera retornado
-     * @param fromIndex Chave em que a sublista comecara
-     * @param toIndex   Chave em que a sublista acabara (inclui ate toIndex-1)
+     * @param node      Nó iterador de cada função
+     * @param response  Nó raiz que será retornado
+     * @param fromIndex Chave em que a sublista começará
+     * @param toIndex   Chave em que a sublista acabará (inclui até toIndex-1)
      */
     private void generateQueue(Node node, Queue response, double fromIndex, double toIndex) {
         while (node != null) {
@@ -179,9 +179,9 @@ public class Queue extends Node implements MyLists<Queue> {
     }
 
     /**
-     * Metodo que retorna uma nova fila a partir de uma sublista dentro de um intervalo especifico
+     * Método que retorna uma nova fila a partir de uma sublista dentro de um intervalo específico
      *
-     * @param fromIndex Valor em que comeca a lista
+     * @param fromIndex Valor em que começa a lista
      * @param toIndex   Valor em que a lista acaba (toIndex - 1)
      * @return Queue
      */
@@ -193,7 +193,7 @@ public class Queue extends Node implements MyLists<Queue> {
     }
 
     /**
-     * Metodo que exibe a maior chave a partir de uma fila
+     * Método que exibe a maior chave a partir de uma fila
      *
      * @param queue Tipo da lista utilizada
      * @return double
@@ -216,7 +216,7 @@ public class Queue extends Node implements MyLists<Queue> {
     }
 
     /**
-     * Metodo que exibe a menor chave a partir de uma fila
+     * Método que exibe a menor chave a partir de uma fila
      *
      * @param queue Tipo da lista utilizada
      * @return double

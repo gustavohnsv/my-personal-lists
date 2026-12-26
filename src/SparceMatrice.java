@@ -10,7 +10,7 @@ public class SparceMatrice extends NodeXY implements MyMatrices<SparceMatrice> {
     private NodeXY root;
 
     /**
-     * Metodo que verifica se a matriz esta vazia
+     * Método que verifica se a matriz está vazia
      *
      * @return boolean
      */
@@ -20,7 +20,7 @@ public class SparceMatrice extends NodeXY implements MyMatrices<SparceMatrice> {
     }
 
     /**
-     * Metodo que cria um novo no com o valor passado como chave
+     * Método que cria um novo nó com o valor passado como chave
      *
      * @param key Valor passado como chave
      * @return Node
@@ -32,11 +32,11 @@ public class SparceMatrice extends NodeXY implements MyMatrices<SparceMatrice> {
     }
 
     /**
-     * Metodo que cria um novo no e acrescenta ele para a matriz, conforme as coordenadas
+     * Método que cria um novo nó e o acrescenta à matriz, conforme as coordenadas
      *
-     * @param key Chave do no que sera inserido
-     * @param x   Coordenada X do no que sera inserido
-     * @param y   Coordenada Y do no que sera inserido
+     * @param key Chave do nó que será inserido
+     * @param x   Coordenada X do nó que será inserido
+     * @param y   Coordenada Y do nó que será inserido
      * @return boolean
      */
     @Override
@@ -65,9 +65,9 @@ public class SparceMatrice extends NodeXY implements MyMatrices<SparceMatrice> {
     }
 
     /**
-     * Metodo que remove um no da matriz, mantendo as propriedades de uma arvore binaria de busca
+     * Método que remove um nó da matriz pela chave
      *
-     * @param key Chave para a exclusao
+     * @param key Chave para a exclusão
      * @return boolean
      */
     @Override
@@ -98,7 +98,7 @@ public class SparceMatrice extends NodeXY implements MyMatrices<SparceMatrice> {
     }
 
     /**
-     * Metodo que modifica um no existente da matriz, dada a chave passdada como parametro e
+     * Método que modifica um nó existente da matriz, dada a chave passada como parâmetro e
      * muda seu valor para uma nova chave
      *
      * @param oldKey Valor da chave antiga
@@ -113,7 +113,7 @@ public class SparceMatrice extends NodeXY implements MyMatrices<SparceMatrice> {
     }
 
     /**
-     * Metodo que procura por um no na matriz, dada a chave passada como parametro
+     * Método que procura por um nó na matriz, dada a chave passada como parâmetro
      *
      * @param key Chave para a busca
      * @return Node
@@ -131,7 +131,7 @@ public class SparceMatrice extends NodeXY implements MyMatrices<SparceMatrice> {
     }
 
     /**
-     * Metodo que exibe a matriz
+     * Método que exibe a matriz
      */
     @Override
     public void printNodes() {
@@ -143,9 +143,9 @@ public class SparceMatrice extends NodeXY implements MyMatrices<SparceMatrice> {
     }
 
     /**
-     * Metodo que exibe as informacoes de um no especifico, dada uma chave fornecida como parametro
+     * Método que exibe as informações de um nó específico, dada uma chave fornecida como parâmetro
      *
-     * @param key Chave do no que sera exibido
+     * @param key Chave do nó que será exibido
      */
     @Override
     public void printNode(double key) {
@@ -159,9 +159,9 @@ public class SparceMatrice extends NodeXY implements MyMatrices<SparceMatrice> {
     }
 
     /**
-     * Metodo que verifica se um no com uma chave presente na matriz existe
+     * Método que verifica se um nó com uma chave presente na matriz existe
      *
-     * @param key Chave do no que sera procurado
+     * @param key Chave do nó que será procurado
      * @return boolean
      */
     @Override
@@ -171,12 +171,12 @@ public class SparceMatrice extends NodeXY implements MyMatrices<SparceMatrice> {
     }
 
     /**
-     * Metodo que anexa novo nos para a sublista dentro de um intervalo especifico
+     * Método que anexa novos nós para a sublista dentro de um intervalo específico
      *
-     * @param node         No iterador de cada funcao
-     * @param response     No raiz que sera retornado
-     * @param coordinatesX Arranjo de posicoes limitantes [x, X]
-     * @param coordinatesY Arranjo de posicoes limitantes [y, Y]
+     * @param node         Nó iterador de cada função
+     * @param response     Nó raiz que será retornado
+     * @param coordinatesX Arranjo de posições limitantes [x, X]
+     * @param coordinatesY Arranjo de posições limitantes [y, Y]
      */
     private void generateSublist(NodeXY node, SparceMatrice response, int[] coordinatesX, int[] coordinatesY) {
         while (node != null) {
@@ -189,12 +189,12 @@ public class SparceMatrice extends NodeXY implements MyMatrices<SparceMatrice> {
     }
 
     /**
-     * Metodo que retorna uma nova matriz a partir de uma sublista dentro de um intervalo
-     * especifico
+     * Método que retorna uma nova matriz a partir de uma sublista dentro de um intervalo
+     * específico
      *
-     * @param fromX Valor em que comeca a lista
+     * @param fromX Valor em que começa a lista
      * @param toX   Valor em que a lista acaba (toIndex - 1)
-     * @param fromY Valor em que comeca a lista
+     * @param fromY Valor em que começa a lista
      * @param toY   Valor em que a lista acaba (toIndex - 1)
      * @return SparceMatrice
      */
@@ -208,7 +208,7 @@ public class SparceMatrice extends NodeXY implements MyMatrices<SparceMatrice> {
     }
 
     /**
-     * Metodo que exibe a maior chave a partir de uma matriz
+     * Método que exibe a maior chave a partir de uma matriz
      *
      * @param sparceMatrice Tipo da lista utilizada
      * @return double
@@ -231,7 +231,7 @@ public class SparceMatrice extends NodeXY implements MyMatrices<SparceMatrice> {
     }
 
     /**
-     * Metodo que exibe a menor chave a partir de uma matriz
+     * Método que exibe a menor chave a partir de uma matriz
      *
      * @param sparceMatrice Tipo da lista utilizada
      * @return double

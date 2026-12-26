@@ -14,9 +14,9 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que retorna o no com maior chave da subarvore a partir de um no fornecido
+     * Método que retorna o nó com maior chave da subárvore a partir de um nó fornecido
      *
-     * @param node Raiz da subarvore
+     * @param node Raiz da subárvore
      * @return Node
      */
     private Node maxNode(@NotNull Node node) {
@@ -27,9 +27,9 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que retorna o no com menor chave da subarvore a partir de um no fornecido
+     * Método que retorna o nó com menor chave da subárvore a partir de um nó fornecido
      *
-     * @param node Raiz da subarvore
+     * @param node Raiz da subárvore
      * @return Node
      */
     private Node minNode(@NotNull Node node) {
@@ -40,9 +40,9 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que retorna o valor da altura da subarvore a partir de um no fornecido
+     * Método que retorna o valor da altura da subárvore a partir de um nó fornecido
      *
-     * @param node Raiz da subarvore
+     * @param node Raiz da subárvore
      * @return int
      */
     public int height(Node node) {
@@ -53,15 +53,15 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Classe para guardar um no e sua direcao segundo aplicacoes
+     * Classe para guardar um nó e sua direção segundo aplicações
      */
     private record ParentDirection(Node parent, boolean isLeftChild) {
     }
 
     /**
-     * Metodo que procura pelo pai e qual direcao ele pertence a partir de uma chave
+     * Método que procura pelo pai e a qual direção ele pertence a partir de uma chave
      *
-     * @param key Valor da chave para a procura do no
+     * @param key Valor da chave para a procura do nó
      * @return ParentDirection
      */
     private ParentDirection findFatherAndDirection(double key) {
@@ -85,7 +85,7 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que verifica se a arvore binaria de busca esta vazia
+     * Método que verifica se a árvore binária de busca está vazia
      *
      * @return boolean
      */
@@ -95,7 +95,7 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que cria um novo no com o valor passado como chave
+     * Método que cria um novo nó com o valor passado como chave
      *
      * @param key Valor passado como chave
      * @return Node
@@ -107,9 +107,9 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que cria um novo no e acrescenta ele a arvore, mantendo as propriedades de uma arvore binaria de busca
+     * Método que cria um novo nó e o acrescenta à árvore, mantendo as propriedades de uma árvore binária de busca
      *
-     * @param key Chave da insercao
+     * @param key Chave da inserção
      * @return boolean
      */
     @Override
@@ -143,9 +143,9 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que remove um no da arvore, mantendo as propriedades de uma arvore binaria de busca
+     * Método que remove um nó da árvore, mantendo as propriedades de uma árvore binária de busca
      *
-     * @param key Chave para a exclusao
+     * @param key Chave para a exclusão
      * @return boolean
      */
     @Override
@@ -216,7 +216,7 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que modifica um no existente da arvore, dada a chave passdada como parametro e
+     * Método que modifica um nó existente da árvore, dada a chave passada como parâmetro e
      * muda seu valor para uma nova chave
      *
      * @param oldKey Valor da chave antiga
@@ -230,7 +230,7 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que procura por um no na arvore, dada a chave passada como parametro
+     * Método que procura por um nó na árvore, dada a chave passada como parâmetro
      *
      * @param key Chave para a busca
      * @return Node
@@ -252,7 +252,7 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que exibe a arvore de busca binaria
+     * Método que exibe a árvore de busca binária
      */
     @Override
     public void printNodes() {
@@ -260,9 +260,9 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que exibe a arvore de busca binaria, a partir de um no fornecido
+     * Método que exibe a árvore de busca binária, a partir de um nó fornecido
      *
-     * @param node Raiz da subarvore
+     * @param node Raiz da subárvore
      */
     public void printNodes(Node node) {
         if (node != null) {
@@ -273,9 +273,9 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que exibe as informacoes de um no especifico, dada uma chave fornecida como parametro
+     * Método que exibe as informações de um nó específico, dada uma chave fornecida como parâmetro
      *
-     * @param key Chave do no que sera exibido
+     * @param key Chave do nó que será exibido
      */
     @Override
     public void printNode(double key) {
@@ -288,9 +288,9 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que verifica se um no com uma chave presente na arvore existe
+     * Método que verifica se um nó com uma chave presente na árvore existe
      *
-     * @param key Chave do no que sera procurado
+     * @param key Chave do nó que será procurado
      * @return boolean
      */
     @Override
@@ -300,12 +300,12 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que anexa novos nos para a sublista dentro de um intervalo especifico
+     * Método que anexa novos nós para a sublista dentro de um intervalo específico
      *
-     * @param node      No iterador de cada funcao
-     * @param response  No raiz que sera retornado
-     * @param fromIndex Chave em que a sublista comecara
-     * @param toIndex   Chave em que a sublista acabara (inclui ate toIndex - 1)
+     * @param node      Nó iterador de cada função
+     * @param response  Nó raiz que será retornado
+     * @param fromIndex Chave em que a sublista começará
+     * @param toIndex   Chave em que a sublista acabará (inclui até toIndex - 1)
      */
     private void generateBinaryTree(Node node, BinaryTree response, double fromIndex, double toIndex) {
         if (node.hasPrevious()) {
@@ -322,9 +322,9 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que retorna uma nova arvore de busca binaria a partir de uma sublista dentro de um intervalo especifico
+     * Método que retorna uma nova árvore de busca binária a partir de uma sublista dentro de um intervalo específico
      *
-     * @param fromIndex Valor em que comeca a lista
+     * @param fromIndex Valor em que começa a lista
      * @param toIndex   Valor em que a lista acaba (toIndex - 1)
      * @return BinaryTree
      */
@@ -335,7 +335,7 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que exibe a maior chave a partir de uma arvore binaria de busca
+     * Método que exibe a maior chave a partir de uma árvore binária de busca
      *
      * @param binaryTree Tipo da lista utilizada
      * @return double
@@ -354,7 +354,7 @@ public class BinaryTree extends Node implements MyLists<BinaryTree> {
     }
 
     /**
-     * Metodo que exibe a menor chave a partir de uma arvore binaria de busca
+     * Método que exibe a menor chave a partir de uma árvore binária de busca
      *
      * @param binaryTree Tipo da lista utilizada
      * @return double
