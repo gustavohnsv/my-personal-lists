@@ -14,7 +14,7 @@ public class DoublyLinkedList extends Node implements MyLists<DoublyLinkedList> 
     }
 
     /**
-     * Metodo que verifica se a lista esta vazia
+     * Método que verifica se a lista está vazia
      *
      * @return boolean
      */
@@ -24,9 +24,9 @@ public class DoublyLinkedList extends Node implements MyLists<DoublyLinkedList> 
     }
 
     /**
-     * Metodo que cria um novo no com o valor passdado como chave
+     * Método que cria um novo nó com o valor passado como chave
      *
-     * @param key Valor da chave para a procura do no
+     * @param key Valor da chave para a procura do nó
      * @return Node
      */
     private @NotNull Node createNode(double key) {
@@ -36,7 +36,7 @@ public class DoublyLinkedList extends Node implements MyLists<DoublyLinkedList> 
     }
 
     /**
-     * Metodo que adiciona um no na lista em ordem crescente
+     * Método que adiciona um nó na lista em ordem crescente
      *
      * @param key Valor passado como chave
      * @return boolean
@@ -80,7 +80,7 @@ public class DoublyLinkedList extends Node implements MyLists<DoublyLinkedList> 
     }
 
     /**
-     * Metodo que remove um no da lista mantendo a ordem crescente
+     * Método que remove um nó da lista mantendo a ordem crescente
      *
      * @param key Double
      * @return boolean
@@ -109,7 +109,7 @@ public class DoublyLinkedList extends Node implements MyLists<DoublyLinkedList> 
     }
 
     /**
-     * Metodo que modifica um no existente da lista, dada a chave passdada como parametro e
+     * Método que modifica um nó existente da lista, dada a chave passada como parâmetro e
      * muda seu valor para uma nova chave
      *
      * @param oldKey Valor da chave antiga
@@ -123,7 +123,7 @@ public class DoublyLinkedList extends Node implements MyLists<DoublyLinkedList> 
     }
 
     /**
-     * Metodo que procura por um no na lista, dada a chave passada como parametro
+     * Método que procura por um nó na lista, dada a chave passada como parâmetro
      *
      * @param key Chave para a busca
      * @return Node
@@ -141,7 +141,7 @@ public class DoublyLinkedList extends Node implements MyLists<DoublyLinkedList> 
     }
 
     /**
-     * Metodo que exibe os nos da lista
+     * Método que exibe os nós da lista
      */
     @Override
     public void printNodes() {
@@ -153,9 +153,9 @@ public class DoublyLinkedList extends Node implements MyLists<DoublyLinkedList> 
     }
 
     /**
-     * Metodo que exibe as informacoes de um no da lista
+     * Método que exibe as informações de um nó da lista
      *
-     * @param key Chave do no que sera exibido
+     * @param key Chave do nó que será exibido
      */
     @Override
     public void printNode(double key) {
@@ -168,9 +168,9 @@ public class DoublyLinkedList extends Node implements MyLists<DoublyLinkedList> 
     }
 
     /**
-     * Metodo que verifica se um no com uma chave presente na lista existe
+     * Método que verifica se um nó com uma chave presente na lista existe
      *
-     * @param key Chave do no que sera procurado
+     * @param key Chave do nó que será procurado
      * @return boolean
      */
     @Override
@@ -192,10 +192,10 @@ public class DoublyLinkedList extends Node implements MyLists<DoublyLinkedList> 
     }
 
     /**
-     * Metodo que retorna uma nova lista duplamente ligada para uma sublista
-     * dentro de um intervalo especifico
+     * Método que retorna uma nova lista duplamente ligada para uma sublista
+     * dentro de um intervalo específico
      *
-     * @param fromIndex Valor em que comeca a lista
+     * @param fromIndex Valor em que começa a lista
      * @param toIndex   Valor em que a lista acaba (toIndex - 1)
      * @return DoublyLinkedList
      */
@@ -207,7 +207,7 @@ public class DoublyLinkedList extends Node implements MyLists<DoublyLinkedList> 
     }
 
     /**
-     * Metodo que exibe a maior chave a partir de uma lista duplamente ligada
+     * Método que exibe a maior chave a partir de uma lista duplamente ligada
      *
      * @param doublyLinkedList Tipo da lista utilizada
      * @return double
@@ -226,7 +226,7 @@ public class DoublyLinkedList extends Node implements MyLists<DoublyLinkedList> 
     }
 
     /**
-     * Metodo que exibe a menor chave a partir de uma lista duplamente ligada
+     * Método que exibe a menor chave a partir de uma lista duplamente ligada
      *
      * @param doublyLinkedList Tipo da lista utilizada
      * @return double

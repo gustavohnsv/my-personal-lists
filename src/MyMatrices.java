@@ -5,78 +5,78 @@
 
 public interface MyMatrices<T extends NodeXY> {
     /**
-     * Metodo que verifica se uma matriz esta vazia
+     * Método que verifica se uma matriz está vazia
      *
      * @return boolean
      */
     boolean isEmpty();
 
     /**
-     * Metodo que adiciona um novo no na matriz
+     * Método que adiciona um novo nó na matriz
      *
-     * @param key Chave do no que sera inserido
-     * @param x   Coordenada X do no que sera inserido
-     * @param y   Coordenada Y do no que sera inserido
+     * @param key Chave do nó que será inserido
+     * @param x   Coordenada X do nó que será inserido
+     * @param y   Coordenada Y do nó que será inserido
      * @return boolean
      */
     boolean setCoordinatedNode(double key, int x, int y);
 
     /**
-     * Metodo que remove um no existente da matriz
+     * Método que remove um nó existente da matriz
      *
-     * @param key Chave do no que sera deletado
+     * @param key Chave do nó que será deletado
      */
     boolean removeNode(double key);
 
     /**
-     * Metodo que edita um no existente da matriz
+     * Método que edita um nó existente da matriz
      *
-     * @param oldKey Antiga chave do no
-     * @param newKey Nova chave do no
+     * @param oldKey Antiga chave do nó
+     * @param newKey Nova chave do nó
      */
     boolean modifyNode(double oldKey, double newKey);
 
     /**
-     * Metodo que procura por um no na matriz, dada a chave passada como parametro
+     * Método que procura por um nó na matriz, dada a chave passada como parâmetro
      *
-     * @param key Chave do no que sera procurado
+     * @param key Chave do nó que será procurado
      * @return T
      */
     NodeXY findNode(double key);
 
     /**
-     * Metodo que exibe todos os nos da matriz
+     * Método que exibe todos os nós da matriz
      */
     void printNodes();
 
     /**
-     * Metodo que exibe as informacoes de um no da matriz
+     * Método que exibe as informações de um nó da matriz
      *
-     * @param key Chave do no que sera exibido
+     * @param key Chave do nó que será exibido
      */
     void printNode(double key);
 
     /**
-     * Metodo que verifica se existe um no com uma chave passada como parametro
+     * Método que verifica se existe um nó com uma chave passada como parâmetro
      *
-     * @param key Chave do no que sera procurado
+     * @param key Chave do nó que será procurado
      * @return boolean
      */
     boolean containsNode(double key);
 
     /**
-     * Metodo que cria uma sub-lista a partir de quatro indices com intervalos [(x, y), (x, y))
+     * Método que cria uma sublista a partir de quatro índices com intervalos [(x, y), (x, y))
      *
-     * @param fromX Valor em que comeca a lista
+     * @param fromX Valor em que começa a lista
      * @param toX   Valor em que a lista acaba (toIndex - 1)
-     * @param fromY Valor em que comeca a lista
+     * @param fromY Valor em que começa a lista
      * @param toY   Valor em que a lista acaba (toIndex - 1)
      * @return NodeXY
      */
     NodeXY subList(int fromX, int toX, int fromY, int toY);
 
     /**
-     * Metodo que retorna o valor da maior chave da matriz
+     * Método que retorna o valor da maior chave da matriz
      *
      * @param t Tipo da lista utilizada
      * @return double
@@ -84,7 +84,7 @@ public interface MyMatrices<T extends NodeXY> {
     double findMax(T t);
 
     /**
-     * Metodo que retorna o valor da menor chave da matriz
+     * Método que retorna o valor da menor chave da matriz
      *
      * @param t Tipo da lista utilizada
      * @return double

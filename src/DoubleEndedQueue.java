@@ -11,7 +11,7 @@ public class DoubleEndedQueue extends Node implements MyLists<DoubleEndedQueue> 
     private Node secondRoot;
 
     /**
-     * Metodo que verifica se o deque esta vazio
+     * Método que verifica se o deque está vazio
      *
      * @return boolean
      */
@@ -21,7 +21,7 @@ public class DoubleEndedQueue extends Node implements MyLists<DoubleEndedQueue> 
     }
 
     /**
-     * Metodo que cria um novo no com o valor passado como chave
+     * Método que cria um novo nó com o valor passado como chave
      *
      * @param key Valor passado como chave
      * @return Node
@@ -33,9 +33,9 @@ public class DoubleEndedQueue extends Node implements MyLists<DoubleEndedQueue> 
     }
 
     /**
-     * Metodo que cria um novo no e acrescenta ele a fila, mantendo as propriedades de um deque
+     * Método que cria um novo nó e o acrescenta à fila, mantendo as propriedades de um deque
      *
-     * @param key Chave da insercao
+     * @param key Chave da inserção
      * @return boolean
      */
     public boolean addNode(double key) {
@@ -59,9 +59,9 @@ public class DoubleEndedQueue extends Node implements MyLists<DoubleEndedQueue> 
     }
 
     /**
-     * Metodo que remove um no da fila, mantendo as propriedades de um deque
+     * Método que remove um nó da fila, mantendo as propriedades de um deque
      *
-     * @param key Chave para a exclusao
+     * @param key Chave para a exclusão
      * @return boolean
      */
     public boolean removeNode(double key) {
@@ -88,7 +88,7 @@ public class DoubleEndedQueue extends Node implements MyLists<DoubleEndedQueue> 
     }
 
     /**
-     * Metodo que modifica um no existente da fila, dada a chave passdada como parametro e
+     * Método que modifica um nó existente da fila, dada a chave passada como parâmetro e
      * muda seu valor para uma nova chave
      *
      * @param oldKey Valor da chave antiga
@@ -102,7 +102,7 @@ public class DoubleEndedQueue extends Node implements MyLists<DoubleEndedQueue> 
     }
 
     /**
-     * Metodo que procura por um no na fila, dada a chave passada como parametro
+     * Método que procura por um nó na fila, dada a chave passada como parâmetro
      *
      * @param key Chave para a busca
      * @return Node
@@ -129,7 +129,7 @@ public class DoubleEndedQueue extends Node implements MyLists<DoubleEndedQueue> 
     }
 
     /**
-     * Metodo que exibe o deque
+     * Método que exibe o deque
      */
     @Override
     public void printNodes() {
@@ -141,9 +141,9 @@ public class DoubleEndedQueue extends Node implements MyLists<DoubleEndedQueue> 
     }
 
     /**
-     * Metodo que exibe as informacoes de um no especifico, dada uma chave fornecida como parametro
+     * Método que exibe as informações de um nó específico, dada uma chave fornecida como parâmetro
      *
-     * @param key Chave do no que sera exibido
+     * @param key Chave do nó que será exibido
      */
     @Override
     public void printNode(double key) {
@@ -156,9 +156,9 @@ public class DoubleEndedQueue extends Node implements MyLists<DoubleEndedQueue> 
     }
 
     /**
-     * Metodo que verifica se um no com uma chave presente na fila existe
+     * Método que verifica se um nó com uma chave presente na fila existe
      *
-     * @param key Chave do no que sera procurado
+     * @param key Chave do nó que será procurado
      * @return boolean
      */
     @Override
@@ -168,12 +168,12 @@ public class DoubleEndedQueue extends Node implements MyLists<DoubleEndedQueue> 
     }
 
     /**
-     * Metodo que anexa novos nos para a sublista dentro de um intervalo especifico
+     * Método que anexa novos nós para a sublista dentro de um intervalo específico
      *
-     * @param node      No iterador de cada funcao
-     * @param response  No raiz que sera retornado
-     * @param fromIndex Chave em que a sublista comecara
-     * @param toIndex   Chave em que a sublista acabara (inclui ate toIndex - 1)
+     * @param node      Nó iterador de cada função
+     * @param response  Nó raiz que será retornado
+     * @param fromIndex Chave em que a sublista começará
+     * @param toIndex   Chave em que a sublista acabará (inclui até toIndex - 1)
      */
     private void generateDEQueue(Node node, DoubleEndedQueue response,
                                  double fromIndex, double toIndex) {
@@ -186,9 +186,9 @@ public class DoubleEndedQueue extends Node implements MyLists<DoubleEndedQueue> 
     }
 
     /**
-     * Metodo que retorna uma nova fila a partir de uma sublista dentro de um intervalo especifico
+     * Método que retorna uma nova fila a partir de uma sublista dentro de um intervalo específico
      *
-     * @param fromIndex Valor em que comeca a lista
+     * @param fromIndex Valor em que começa a lista
      * @param toIndex   Valor em que a lista acaba (toIndex - 1)
      * @return DoubleEndedQueue
      */
@@ -200,7 +200,7 @@ public class DoubleEndedQueue extends Node implements MyLists<DoubleEndedQueue> 
     }
 
     /**
-     * Metodo que exibe a maior chave a partir de uma fila
+     * Método que exibe a maior chave a partir de uma fila
      *
      * @param doubleEndedQueue Tipo da lista utilizada
      * @return double
@@ -223,7 +223,7 @@ public class DoubleEndedQueue extends Node implements MyLists<DoubleEndedQueue> 
     }
 
     /**
-     * Metodo que exibe a menor chave a partir de uma fila
+     * Método que exibe a menor chave a partir de uma fila
      *
      * @param doubleEndedQueue Tipo da lista utilizada
      * @return double

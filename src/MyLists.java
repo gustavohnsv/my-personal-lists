@@ -6,73 +6,73 @@
 public interface MyLists<T extends Node> {
 
     /**
-     * Metodo que verifica se uma lista esta vazia
+     * Método que verifica se uma lista está vazia
      *
      * @return boolean
      */
     boolean isEmpty();
 
     /**
-     * Metodo que adiciona um novo no para a lista
+     * Método que adiciona um novo nó para a lista
      *
-     * @param key Chave do no que sera inserido
+     * @param key Chave do nó que será inserido
      */
     boolean addNode(double key);
 
     /**
-     * Metodo que remove um no existente da lista
+     * Método que remove um nó existente da lista
      *
-     * @param key Chave do no que sera deletado
+     * @param key Chave do nó que será deletado
      */
     boolean removeNode(double key);
 
     /**
-     * Metodo que edita um no existente da lista
+     * Método que edita um nó existente da lista
      *
-     * @param oldKey Antiga chave do no
-     * @param newKey Nova chave do no
+     * @param oldKey Antiga chave do nó
+     * @param newKey Nova chave do nó
      */
     boolean modifyNode(double oldKey, double newKey);
 
     /**
-     * Metodo que procura por um no na lista, dada a chave passada como parametro
+     * Método que procura por um nó na lista, dada a chave passada como parâmetro
      *
-     * @param key Chave do no que sera procurado
+     * @param key Chave do nó que será procurado
      * @return Node
      */
     Node findNode(double key);
 
     /**
-     * Metodo que exibe todos os nos da lista
+     * Método que exibe todos os nós da lista
      */
     void printNodes();
 
     /**
-     * Metodo que exibe as informacoes de um no da lista
+     * Método que exibe as informações de um nó da lista
      *
-     * @param key Chave do no que sera exibido
+     * @param key Chave do nó que será exibido
      */
     void printNode(double key);
 
     /**
-     * Metodo que verifica se existe um no com uma chave passada como parametro
+     * Método que verifica se existe um nó com uma chave passada como parâmetro
      *
-     * @param key Chave do no que sera procurado
+     * @param key Chave do nó que será procurado
      * @return boolean
      */
     boolean containsNode(double key);
 
     /**
-     * Metodo que cria uma sub-lsita a partir de dois indices com intervalos [a, b)
+     * Método que cria uma sublista a partir de dois índices com intervalos [a, b)
      *
-     * @param fromIndex Indice que a sublista
+     * @param fromIndex Índice em que começa a sublista
      * @param toIndex   Valor em que a lista acaba (toIndex - 1)
      * @return T
      */
     T subList(double fromIndex, double toIndex);
 
     /**
-     * Metodo que retorna o valor da maior chave da lista
+     * Método que retorna o valor da maior chave da lista
      *
      * @param t Tipo da lista utilizada
      * @return double
@@ -80,7 +80,7 @@ public interface MyLists<T extends Node> {
     double findMax(T t);
 
     /**
-     * Metodo que retorna o valor da menor chave da lista
+     * Método que retorna o valor da menor chave da lista
      *
      * @param t Tipo da lista utilizada
      * @return double

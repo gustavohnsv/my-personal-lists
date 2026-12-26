@@ -14,7 +14,7 @@ public class LinkedList extends Node implements MyLists<LinkedList> {
     }
 
     /**
-     * Metodo que verifica se a lista esta vazia
+     * Método que verifica se a lista está vazia
      *
      * @return boolean
      */
@@ -24,7 +24,7 @@ public class LinkedList extends Node implements MyLists<LinkedList> {
     }
 
     /**
-     * Metodo que cria um novo no com o valor passado como chave
+     * Método que cria um novo nó com o valor passado como chave
      *
      * @param key Valor passado como chave
      * @return Node
@@ -36,9 +36,9 @@ public class LinkedList extends Node implements MyLists<LinkedList> {
     }
 
     /**
-     * Metodo que cria um novo no na lista, mantendo a ordem crescente das chaves
+     * Método que cria um novo nó na lista, mantendo a ordem crescente das chaves
      *
-     * @param key Chave da insercao
+     * @param key Chave da inserção
      * @return boolean
      */
     @Override
@@ -71,9 +71,9 @@ public class LinkedList extends Node implements MyLists<LinkedList> {
     }
 
     /**
-     * Metodo que remove um no da lista, mantendo a ordem crescente das chaves
+     * Método que remove um nó da lista, mantendo a ordem crescente das chaves
      *
-     * @param key Chave para a exclusao
+     * @param key Chave para a exclusão
      * @return boolean
      */
     @Override
@@ -97,7 +97,7 @@ public class LinkedList extends Node implements MyLists<LinkedList> {
     }
 
     /**
-     * Metodo que modifica um no existente da lista, dada a chave passdada como parametro e
+     * Método que modifica um nó existente da lista, dada a chave passada como parâmetro e
      * muda seu valor para uma nova chave
      *
      * @param oldKey Valor da chave antiga
@@ -111,7 +111,7 @@ public class LinkedList extends Node implements MyLists<LinkedList> {
     }
 
     /**
-     * Metodo que procura por um no na lista, dada a chave passada como parametro
+     * Método que procura por um nó na lista, dada a chave passada como parâmetro
      *
      * @param key Chave para a busca
      * @return Node
@@ -129,7 +129,7 @@ public class LinkedList extends Node implements MyLists<LinkedList> {
     }
 
     /**
-     * Metodo que exibe a lista
+     * Método que exibe a lista
      */
     @Override
     public void printNodes() {
@@ -141,9 +141,9 @@ public class LinkedList extends Node implements MyLists<LinkedList> {
     }
 
     /**
-     * Metodo que exibe as informacoes de um no especifico, dada uma chave fornecida como parametro
+     * Método que exibe as informações de um nó específico, dada uma chave fornecida como parâmetro
      *
-     * @param key Chave do no que sera exibido
+     * @param key Chave do nó que será exibido
      */
     @Override
     public void printNode(double key) {
@@ -156,9 +156,9 @@ public class LinkedList extends Node implements MyLists<LinkedList> {
     }
 
     /**
-     * Metodo que verifica se um no com uma chave presente na lista existe
+     * Método que verifica se um nó com uma chave presente na lista existe
      *
-     * @param key Chave do no que sera procurado
+     * @param key Chave do nó que será procurado
      * @return boolean
      */
     @Override
@@ -168,12 +168,12 @@ public class LinkedList extends Node implements MyLists<LinkedList> {
     }
 
     /**
-     * Metodo que anexa novos nos para a sublista dentro de um intervalo especifico
+     * Método que anexa novos nós para a sublista dentro de um intervalo específico
      *
-     * @param node      No iterador de cada funcao
-     * @param response  No raiz que sera retornado
-     * @param fromIndex Chave em que a sublista comecara
-     * @param toIndex   Chave em que a sublista acabara (inclui ate toIndex - 1)
+     * @param node      Nó iterador de cada função
+     * @param response  Nó raiz que será retornado
+     * @param fromIndex Chave em que a sublista começará
+     * @param toIndex   Chave em que a sublista acabará (inclui até toIndex - 1)
      */
     private void generateLinkedList(Node node, LinkedList response, double fromIndex, double toIndex) {
         while (node != null) {
@@ -187,9 +187,9 @@ public class LinkedList extends Node implements MyLists<LinkedList> {
     }
 
     /**
-     * Metodo que retorna uma nova lista a partir de uma sublista dentro de um intervalo especifico
+     * Método que retorna uma nova lista a partir de uma sublista dentro de um intervalo específico
      *
-     * @param fromIndex Valor em que comeca a lista
+     * @param fromIndex Valor em que começa a lista
      * @param toIndex   Valor em que a lista acaba (toIndex - 1)
      * @return BinaryTree
      */
@@ -201,7 +201,7 @@ public class LinkedList extends Node implements MyLists<LinkedList> {
     }
 
     /**
-     * Metodo que exibe a maior chave a partir de uma lista
+     * Método que exibe a maior chave a partir de uma lista
      *
      * @param linkedList Tipo da lista utilizada
      * @return double
@@ -216,7 +216,7 @@ public class LinkedList extends Node implements MyLists<LinkedList> {
     }
 
     /**
-     * Metodo que exibe a menor chave a partir de uma lista
+     * Método que exibe a menor chave a partir de uma lista
      *
      * @param linkedList Tipo da lista utilizada
      * @return double

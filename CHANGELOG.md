@@ -4,12 +4,12 @@
 
 ### ➕ Added:
 - Estrutura de dados Node
-- Interface MyLists para listas dinamicas 
+- Interface MyLists para listas dinâmicas
 - Estruturas de dados baseadas em Node
     - Lista ligada
     - Lista duplamente ligada
-    - Arvore binaria de busca (ABB)
-- Biblioteca para testes unitarios JUnit
+    - Árvore binária de busca (ABB)
+- Biblioteca para testes unitários JUnit
 
 ## 🔩 [2.1.0] - 26-05-2024
 
@@ -18,18 +18,18 @@
   - Fila
   - Fila duplamente ligada (Deque)
   - Matriz esparsa
-- Testes unitarios para as atuais implementacoes de estruturas de dados
+- Testes unitários para as atuais implementações de estruturas de dados
 - Javadoc em cada arquivo principal
-- Funcoes novas na interface MyLists
+- Funções novas na interface MyLists
 - Arquivo para changelog
 
 ### ➖ Changed
 - Arquivo readme
 
 ### ➖ Removed
-- Planejamento para implementacao de Heap
+- Planejamento para implementação de Heap
 
 ## 🔩 [2.1.1] - 28-05-2024
 
 ### ➖ Changed
-- Testes unitarios movidos para uma pasta separada
+- Testes unitários movidos para uma pasta separada

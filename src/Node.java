@@ -10,7 +10,7 @@ public class Node {
     private Node previous;
 
     /**
-     * Metodo para definir um valor para a chave
+     * Método para definir um valor para a chave
      *
      * @param key Valor para ser definido como chave
      */
@@ -19,25 +19,25 @@ public class Node {
     }
 
     /**
-     * Metodo para definir um no anterior ao atual
+     * Método para definir um nó anterior ao atual
      *
-     * @param previous No para ser definido como anterior do no atual
+     * @param previous Nó para ser definido como anterior do nó atual
      */
     public void setPrevious(Node previous) {
         this.previous = previous;
     }
 
     /**
-     * Metodo para definir um no sucessor ao atual
+     * Método para definir um nó sucessor ao atual
      *
-     * @param next No para ser definido como sucessor do no atual
+     * @param next Nó para ser definido como sucessor do nó atual
      */
     public void setNext(Node next) {
         this.next = next;
     }
 
     /**
-     * Metodo para obter o valor da chave do no
+     * Método para obter o valor da chave do nó
      *
      * @return double
      */
@@ -46,7 +46,7 @@ public class Node {
     }
 
     /**
-     * Metodo para obter o no sucessor
+     * Método para obter o nó sucessor
      *
      * @return Node
      */
@@ -55,7 +55,7 @@ public class Node {
     }
 
     /**
-     * Metodo para obter o no anterior
+     * Método para obter o nó anterior
      *
      * @return Node
      */
@@ -64,7 +64,7 @@ public class Node {
     }
 
     /**
-     * Metodo que verifica se o no atual possui um no sucessor
+     * Método que verifica se o nó atual possui um nó sucessor
      *
      * @return boolean
      */
@@ -73,7 +73,7 @@ public class Node {
     }
 
     /**
-     * Metodo que verifica se o no atual possui um no anterior
+     * Método que verifica se o nó atual possui um nó anterior
      *
      * @return boolean
      */

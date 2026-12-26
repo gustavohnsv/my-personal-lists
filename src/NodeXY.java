@@ -12,7 +12,7 @@ public class NodeXY {
     private NodeXY previous;
 
     /**
-     * Metodo para definir um valor para a chave
+     * Método para definir um valor para a chave
      *
      * @param key Valor para ser definido como chave
      */
@@ -21,43 +21,43 @@ public class NodeXY {
     }
 
     /**
-     * Metodo para definir a posicao do no com base na coordenada X
+     * Método para definir a posição do nó com base na coordenada X
      *
-     * @param coordinateX Valor para ser definido como posicao X
+     * @param coordinateX Valor para ser definido como posição X
      */
     public void setCoordinateX(int coordinateX) {
         this.coordinateX = coordinateX;
     }
 
     /**
-     * Metodo para definir a posicao do no com base na coordenada Y
+     * Método para definir a posição do nó com base na coordenada Y
      *
-     * @param coordinateY Valor para ser definido como posicao Y
+     * @param coordinateY Valor para ser definido como posição Y
      */
     public void setCoordinateY(int coordinateY) {
         this.coordinateY = coordinateY;
     }
 
     /**
-     * Metodo para definir um no sucessor ao atual
+     * Método para definir um nó sucessor ao atual
      *
-     * @param next No para ser definido como sucessor do no atual
+     * @param next Nó para ser definido como sucessor do nó atual
      */
     public void setNext(NodeXY next) {
         this.next = next;
     }
 
     /**
-     * Metodo para definir um no anterior ao atual
+     * Método para definir um nó anterior ao atual
      *
-     * @param previous No para ser definido como anterior do no atual
+     * @param previous Nó para ser definido como anterior do nó atual
      */
     public void setPrevious(NodeXY previous) {
         this.previous = previous;
     }
 
     /**
-     * Metodo para obter o valor da chave do no
+     * Método para obter o valor da chave do nó
      *
      * @return double
      */
@@ -66,7 +66,7 @@ public class NodeXY {
     }
 
     /**
-     * Metodo para obter o valor da coordenada X do no
+     * Método para obter o valor da coordenada X do nó
      *
      * @return int
      */
@@ -75,7 +75,7 @@ public class NodeXY {
     }
 
     /**
-     * Metodo para obter o valor da coordenada Y do no
+     * Método para obter o valor da coordenada Y do nó
      *
      * @return int
      */
@@ -84,7 +84,7 @@ public class NodeXY {
     }
 
     /**
-     * Metodo para obter o no sucessor
+     * Método para obter o nó sucessor
      *
      * @return Node
      */
@@ -93,7 +93,7 @@ public class NodeXY {
     }
 
     /**
-     * Metodo para obter o no anterior
+     * Método para obter o nó anterior
      *
      * @return Node
      */
@@ -102,7 +102,7 @@ public class NodeXY {
     }
 
     /**
-     * Metodo que verifica se o no atual possui um no sucessor
+     * Método que verifica se o nó atual possui um nó sucessor
      *
      * @return boolean
      */
@@ -111,7 +111,7 @@ public class NodeXY {
     }
 
     /**
-     * Metodo que verifica se o no atual possui um no anterior
+     * Método que verifica se o nó atual possui um nó anterior
      *
      * @return boolean
      */
